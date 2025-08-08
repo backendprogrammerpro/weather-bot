@@ -8,7 +8,7 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 from aiogram.filters import CommandStart
 from aiogram.types import Message
 from aiogram.client.default import DefaultBotProperties
-from aiogram.filters import Commande
+from aiogram.filters import Command
 from database import create_pool, upsert_user, get_user
 from datetime import datetime
 
@@ -298,7 +298,7 @@ async def location_handler(message: types.Message):
         for i in range(days):
             try:
                 day = data["daily"][i]
-                date = datetime.fromtimestamp(day["dt"]).strftime("%Y-%m-%d")
+                dat+e = datetime.fromtimestamp(day["dt"]).strftime("%Y-%m-%d")
                 description = day["weather"][0]["description"].capitalize()
                 temp_min = day["temp"]["min"]
                 temp_max = day["temp"]["max"]
