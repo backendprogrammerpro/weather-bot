@@ -298,7 +298,7 @@ async def location_handler(message: types.Message):
         for i in range(days):
             try:
                 day = data["daily"][i]
-                dat+e = datetime.fromtimestamp(day["dt"]).strftime("%Y-%m-%d")
+                date = datetime.fromtimestamp(day["dt"]).strftime("%Y-%m-%d")
                 description = day["weather"][0]["description"].capitalize()
                 temp_min = day["temp"]["min"]
                 temp_max = day["temp"]["max"]
